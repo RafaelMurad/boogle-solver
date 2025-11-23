@@ -1,0 +1,25 @@
+# Source files (we ship compiled dist/)
+src/
+
+# Tests
+tests/
+*.test.ts
+jest.config.js
+coverage/
+
+# TypeScript configs (except for reference)
+tsconfig.json
+tsconfig.*.json
+
+# IDE
+.idea/
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+.DS_Store
+*.log
+.env*

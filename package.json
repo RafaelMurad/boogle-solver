@@ -1,0 +1,97 @@
+{
+  "name": "tempus-time",
+  "version": "1.0.0",
+  "description": "A modern, immutable, tree-shakeable date/time library for JavaScript and TypeScript. Inspired by Temporal API with zero dependencies.",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "types": "./dist/types/index.d.ts"
+    },
+    "./duration": {
+      "import": "./dist/esm/duration.js",
+      "require": "./dist/cjs/duration.js",
+      "types": "./dist/types/duration.d.ts"
+    },
+    "./timezone": {
+      "import": "./dist/esm/timezone.js",
+      "require": "./dist/cjs/timezone.js",
+      "types": "./dist/types/timezone.d.ts"
+    },
+    "./relative": {
+      "import": "./dist/esm/relative.js",
+      "require": "./dist/cjs/relative.js",
+      "types": "./dist/types/relative.d.ts"
+    },
+    "./format": {
+      "import": "./dist/esm/format.js",
+      "require": "./dist/cjs/format.js",
+      "types": "./dist/types/format.d.ts"
+    },
+    "./parse": {
+      "import": "./dist/esm/parse.js",
+      "require": "./dist/cjs/parse.js",
+      "types": "./dist/types/parse.d.ts"
+    },
+    "./utils": {
+      "import": "./dist/esm/utils.js",
+      "require": "./dist/cjs/utils.js",
+      "types": "./dist/types/utils.d.ts"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "npm run build:esm && npm run build:cjs && npm run build:types",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "build:cjs": "tsc -p tsconfig.cjs.json",
+    "build:types": "tsc -p tsconfig.types.json",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build && npm test"
+  },
+  "keywords": [
+    "date",
+    "time",
+    "datetime",
+    "timezone",
+    "duration",
+    "temporal",
+    "immutable",
+    "typescript",
+    "parse",
+    "format",
+    "relative-time",
+    "i18n",
+    "internationalization"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RafaelMurad/boogle-solver.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RafaelMurad/boogle-solver/issues"
+  },
+  "homepage": "https://github.com/RafaelMurad/boogle-solver#readme",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
